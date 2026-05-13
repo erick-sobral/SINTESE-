@@ -1,2 +1,6 @@
-# SINTESE-
-O projeto de síntese sobre Git e GitHub tem como objetivo apresentar a importância dessas ferramentas no desenvolvimento de softwares. O Git permite controlar versões e registrar alterações em arquivos, enquanto o GitHub facilita o armazenamento e a colaboração em projetos, promovendo organização e trabalho em equipe.
+# SINTESE- git - github
+O projeto de síntese sobre Git e GitHub tem como objetivo apresentar a importância dessas ferramentas no desenvolvimento de softwares e na organização de projetos tecnológicos. O Git é um sistema de controle de versão que permite registrar alterações em arquivos, facilitando o acompanhamento do desenvolvimento de um projeto, além de possibilitar o trabalho em equipe de forma organizada. Já o GitHub é uma plataforma online que utiliza o Git para armazenar, compartilhar e colaborar em projetos, sendo muito utilizado por programadores e empresas de tecnologia.
+
+Durante o desenvolvimento do projeto, serão abordados conceitos fundamentais como criação de repositórios, commits, branches, merge, clonagem de projetos e envio de arquivos para a nuvem. Além disso, o trabalho destacará como essas ferramentas contribuem para a colaboração entre desenvolvedores, segurança das versões do código e maior produtividade em equipes.
+
+O projeto também pretende demonstrar, na prática, o uso do Git e do GitHub através de exemplos simples e atividades que simulam situações reais do ambiente de programação. Dessa forma, busca-se desenvolver conhecimentos técnicos, habilidades de organização e noções de trabalho colaborativo, competências essenciais no mercado de tecnologia atual.
